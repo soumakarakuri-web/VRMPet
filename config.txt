@@ -24,7 +24,7 @@ FISH_API_BASE = https://api.fish.audio
 AGENT = 
 
 # TTS voice model; the valid names are read from the API at startup
-MODEL = drama-3
+MODEL = drama-3sk-fish-****QgG
 
 # what the pet says when it appears; empty means it waits to be spoken to. \n is a line break
 GREET = [I have just started the app and your avatar is standing on my desktop in front of me. Greet me in character, in one short sentence.]
